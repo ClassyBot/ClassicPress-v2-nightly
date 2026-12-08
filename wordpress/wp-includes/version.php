@@ -27,7 +27,7 @@
  *
  * @global string $cp_version
  */
-$cp_version = '2.7.4+migration.20261206';
+$cp_version = '2.7.4+migration.20261207';
 
 /**
  * The WordPress version string.
