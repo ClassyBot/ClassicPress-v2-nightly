@@ -53,7 +53,7 @@ function classicpress_asset_version( $type = 'script', $handle = null ) {
 	static $default_version;
 
 	if ( empty( $default_version ) ) {
-		$default_version = 'cp_789f1061';
+		$default_version = 'cp_d3595f7b';
 	}
 
 	/**
